@@ -1,3 +1,9 @@
+- name: SUSE AI Factory how-to videos
+  role: Author
+  text: "A learning path of short narrated videos recorded on live lab clusters: GPU infrastructure, models and AI apps, edge AI, observability and security for AI, Liz the Rancher AI agent, MCP servers, and business use cases."
+  links:
+    - { label: "Watch", url: "https://suse-ai-factory-videos.5glinux.com/" }
+    - { label: "Repo", url: "https://github.com/abonillabeeche/suse-ai-factory-videos" }
 - name: SUSE Virtualization how-to videos
   role: Author
   text: "A learning path of short narrated videos recorded on live SUSE Virtualization clusters: VMs, storage, networking, live migration, Rancher, add-ons and observability."
